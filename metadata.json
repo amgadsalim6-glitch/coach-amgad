@@ -1,0 +1,6 @@
+{
+  "name": "COACH AMGAD — Online Fitness Coaching",
+  "description": "Premium bilingual online fitness coaching by Coach Amgad. Personalized 90-day training and nutrition programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
