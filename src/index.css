@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #061B32;
+  --color-navy-card: #092642;
+  --color-cyan-primary: #39D5F5;
+  --color-cyan-secondary: #42B7D7;
+  --color-cyan-light: #8CEBFF;
+  --color-ink-light: #F4F8FC;
+
+  --font-display: "Barlow Condensed", "Cairo", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Cairo", system-ui, sans-serif;
+  --font-arabic: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #061B32;
+    color: #F4F8FC;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-arabic);
+  }
+
+  body {
+    background-color: #061B32;
+    color: #F4F8FC;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid #39D5F5;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+html[dir="rtl"] .font-display {
+  font-family: var(--font-arabic);
+}
+
+.pro-package-gradient {
+  background: linear-gradient(180deg, #8CEBFF 0%, #39D5F5 100%);
+}
+
+.hero-cyan-glow {
+  background: radial-gradient(
+    ellipse 62% 52% at 50% 34%,
+    rgba(57, 213, 245, 0.16) 0%,
+    rgba(66, 183, 215, 0.06) 44%,
+    rgba(6, 27, 50, 0) 78%
+  );
+}
+
+.hero-vertical-scrim {
+  background: linear-gradient(
+    180deg,
+    #061B32 0%,
+    rgba(6, 27, 50, 0.94) 16%,
+    rgba(6, 27, 50, 0.34) 32%,
+    rgba(6, 27, 50, 0.14) 52%,
+    rgba(6, 27, 50, 0.42) 74%,
+    rgba(6, 27, 50, 0.92) 90%,
+    #061B32 100%
+  );
+}
+
+.hero-split-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(6, 27, 50, 0.78) 0%,
+    rgba(6, 27, 50, 0.1) 20%,
+    rgba(6, 27, 50, 0.16) 36%,
+    rgba(6, 27, 50, 0.96) 50%,
+    rgba(6, 27, 50, 0.16) 64%,
+    rgba(6, 27, 50, 0.1) 80%,
+    rgba(6, 27, 50, 0.78) 100%
+  );
+}
+
+.hero-radial-scrim {
+  background: radial-gradient(
+    ellipse 64% 46% at 50% 54%,
+    rgba(6, 27, 50, 0.72) 0%,
+    rgba(6, 27, 50, 0.38) 54%,
+    rgba(6, 27, 50, 0.08) 100%
+  );
+}
+
+.terms-white-glow {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.9),
+    0 0 22px rgba(255, 255, 255, 0.34),
+    0 0 56px rgba(255, 255, 255, 0.16),
+    0 24px 64px rgba(0, 0, 0, 0.72);
+}
+
+.intro-scan-grid {
+  background-image:
+    linear-gradient(to right, rgba(57, 213, 245, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 213, 245, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes typing-cursor-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-typing-cursor {
+  animation: typing-cursor-blink 0.72s steps(1, end) infinite;
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+.animate-marquee-ltr {
+  animation: marquee-ltr 26s linear infinite;
+}
+
+.animate-marquee-rtl {
+  animation: marquee-rtl 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-ltr,
+  .animate-marquee-rtl {
+    animation: none;
+  }
+}
