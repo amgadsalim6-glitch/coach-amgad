@@ -50,6 +50,21 @@ export const en = {
     durationPrefix: 'Duration:',
     currency: 'EGP',
     termsNote: 'All coaching packages have the same duration: 90 DAYS (3 MONTHS).',
+    discountBadge: '30% OFF',
+    originalPriceLabel: 'Original price',
+    discountedPriceLabel: 'Discounted price',
+  },
+  newYearOffer: {
+    heading: 'NEW YEAR SPECIAL OFFER',
+    subtitle: 'NEW YEAR • LIMITED TIME OFFER',
+    countdownLabel: 'OFFER ENDS IN',
+    countdownUnits: {
+      days: 'DAYS',
+      hours: 'HOURS',
+      minutes: 'MINUTES',
+      seconds: 'SECONDS',
+    },
+    timezoneNote: 'Offer timing is based on Africa/Cairo.',
   },
   finalCta: {
     headline: 'STOP MAKING EXCUSES. START BUILDING YOURSELF.',

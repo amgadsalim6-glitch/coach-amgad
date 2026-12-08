@@ -52,6 +52,21 @@ export const ar: TranslationDictionary = {
     durationPrefix: 'المدة:',
     currency: 'جنيه',
     termsNote: 'جميع الباقات مدتها 90 يوم (3 شهور).',
+    discountBadge: 'خصم 30%',
+    originalPriceLabel: 'السعر الأصلي',
+    discountedPriceLabel: 'السعر بعد الخصم',
+  },
+  newYearOffer: {
+    heading: 'عرض خاص للعام الجديد',
+    subtitle: 'العام الجديد • لفترة محدودة',
+    countdownLabel: 'ينتهي العرض خلال',
+    countdownUnits: {
+      days: 'أيام',
+      hours: 'ساعات',
+      minutes: 'دقائق',
+      seconds: 'ثوانٍ',
+    },
+    timezoneNote: 'توقيت العرض حسب توقيت القاهرة.',
   },
   finalCta: {
     headline: 'بطل أعذار وابدأ دلوقتي.',
