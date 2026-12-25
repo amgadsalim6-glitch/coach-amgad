@@ -166,7 +166,7 @@ test('typewriter utilities slice Arabic/English safely and split COACH AMGAD seg
   assert.equal(getTranslations('en').testimonials.heading, 'WHAT THEY SAY ABOUT US');
   assert.equal(getTranslations('ar').testimonials.heading, 'قالوا عنّا');
 
-  assert.equal(TRANSFORMATIONS.length, 4);
+  assert.equal(TRANSFORMATIONS.length, 7);
   for (const item of TRANSFORMATIONS) {
     assert.equal(item.isPlaceholder, false);
     assert.ok(item.src.startsWith('/assets/aistudio/'));
