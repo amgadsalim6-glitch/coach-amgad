@@ -12,7 +12,7 @@ export const PACKAGES: PackagePlan[] = [
       en: 'BASIC',
       ar: 'BASIC',
     },
-    priceEgp: 1500,
+    priceEgp: 500,
     duration: {
       en: '90 DAYS',
       ar: '90 يوم (3 شهور)',
@@ -51,7 +51,7 @@ export const PACKAGES: PackagePlan[] = [
       en: 'MOST POPULAR',
       ar: 'الأكثر اختيارًا',
     },
-    priceEgp: 3000,
+    priceEgp: 1000,
     duration: {
       en: '90 DAYS',
       ar: '90 يوم (3 شهور)',
@@ -90,7 +90,7 @@ export const PACKAGES: PackagePlan[] = [
       en: 'VIP',
       ar: 'VIP',
     },
-    priceEgp: 4500,
+    priceEgp: 1500,
     duration: {
       en: '90 DAYS',
       ar: '90 يوم (3 شهور)',
