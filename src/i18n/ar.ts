@@ -69,8 +69,8 @@ export const ar: TranslationDictionary = {
     timezoneNote: 'توقيت العرض حسب توقيت القاهرة.',
   },
   finalCta: {
-    headline: 'بطل أعذار وابدأ دلوقتي.',
-    supporting: 'رحلتك بتبدأ بقرار واحد.',
+    headline: 'بطل علوقية، اختار باقتك وابدأ يا فحل!',
+    supporting: 'رحلة التغيير بتبدأ بضغطة زرار.',
     primaryCta: 'ابدأ دلوقتي',
     secondaryCta: 'شوف الباقات',
   },
