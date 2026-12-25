@@ -28,7 +28,7 @@ export const ar: TranslationDictionary = {
   },
   hero: {
     title: 'COACH AMGAD',
-    headline: 'الانضباط يصنع الفرق. والقوة أسلوب حياة.',
+    headline: 'وجع البداية.. ولا وجع الندم؟',
     sinceLabel: 'بدأت رحلة التدريب منذ 2021',
     primaryCta: 'ابدأ دلوقتي',
     secondaryCta: 'شوف الباقات',
